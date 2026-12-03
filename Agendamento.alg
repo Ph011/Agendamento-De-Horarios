@@ -1,4 +1,4 @@
-Algoritmo "AGENDA DO CAPS (cópia 4)"
+Algoritmo "AGENDA DO CAPS"
 
 var
    doutores: vetor[0..2] de caractere
